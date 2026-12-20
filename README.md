@@ -1,3 +1,93 @@
+<!-- TEKNOFEST-README-HEADER: v1 -->
+<a id="ust"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/banner-light.svg" />
+  <img alt="🎬 TEKNOFEST 2025: Yapay Zeka ile Sinema ve Medya Sanatları banner" src="./docs/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<h1>🎬 TEKNOFEST 2025: Yapay Zeka ile Sinema ve Medya Sanatları</h1>
+
+<p><strong>TEKNOFEST 2026 için geliştirilen açık mühendislik projesi.</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/TEKNOFEST-2026-E30A17?style=for-the-badge&logo=rocket&logoColor=white" alt="TEKNOFEST 2026" />
+  <img src="https://img.shields.io/badge/README-TECHNICAL-0B192C?style=for-the-badge" alt="Technical README" />
+  <a href="https://github.com/bahattinyunus/teknofest-ai-filmmaking-platform/commits/main"><img src="https://img.shields.io/github/last-commit/bahattinyunus/teknofest-ai-filmmaking-platform?style=for-the-badge&color=06B6D4&label=SON%20COMMIT" alt="Son commit" /></a>
+</p>
+
+<p>
+  <a href="#proje-ozeti"><strong>Özet</strong></a> •
+  <a href="#mimari-ve-teknik-kapsam"><strong>Mimari</strong></a> •
+  <a href="#dogrulama-ve-metrikler"><strong>Metrikler</strong></a> •
+  <a href="#kurulum-ve-calistirma"><strong>Kurulum</strong></a> •
+  <a href="#guvenli-kullanim"><strong>Güvenlik</strong></a>
+</p>
+
+</div>
+
+---
+
+<a id="proje-ozeti"></a>
+## Proje Özeti
+
+> [!IMPORTANT]
+> **Yarışma bağlamı:** TEKNOFEST 2026
+> **Depo:** [`bahattinyunus/teknofest-ai-filmmaking-platform`](https://github.com/bahattinyunus/teknofest-ai-filmmaking-platform)
+> **Kapsam:** Bu README, teknik hakemin ilk incelemesinde projenin amacı, çalıştırılabilirliği ve doğrulama durumunu hızlıca değerlendirebilmesi için standardize edilmiştir.
+
+﻿![TEKNOFEST AI Film Banner](assets/teknofest_banner.png).
+
+> **Kaynak içerik:** Aşağıdaki özgün dokümantasyon, proje ayrıntılarının asıl kaynağıdır. Bu üst bölüm yalnızca ortak TEKNOFEST sunum standardını sağlar; proje metrikleri ve iddiaları mevcut içerikteki kanıtlarla birlikte değerlendirilmelidir.
+
+<a id="mimari-ve-teknik-kapsam"></a>
+## Mimari ve Teknik Kapsam
+
+Bu depodaki modüller, çalışma akışları ve sistem sınırları için aşağıdaki özgün README bölümlerine bakın. Yeni teknik iddialar eklenmemiş; proje sahibinin mevcut dokümantasyonu korunmuştur.
+
+```mermaid
+flowchart LR
+    A[Veri / Sensör / Girdi] --> B[İşleme ve Karar Katmanı]
+    B --> C[Çıktı / Kontrol / Görselleştirme]
+    C --> D[Loglama ve Doğrulama]
+    D -. geri besleme .-> B
+    classDef input fill:#0B192C,stroke:#06B6D4,color:#F8FAFC
+    classDef core fill:#1E293B,stroke:#E30A17,color:#F8FAFC
+    classDef output fill:#0F172A,stroke:#10B981,color:#F8FAFC
+    class A input
+    class B core
+    class C,D output
+```
+
+<a id="dogrulama-ve-metrikler"></a>
+## Doğrulama ve Metrikler
+
+> [!NOTE]
+> Metrik değerleri, test koşulları veya saha sonuçları bu otomatik üst bölümde uydurulmamıştır. Projeye özgü ölçümler aşağıdaki özgün dokümantasyonda mevcutsa oradan alınmalıdır; yoksa gerçek test sonuçlarıyla güncellenmelidir.
+
+| Kontrol alanı | Beklenen kanıt | Durum |
+| :--- | :--- | :---: |
+| Kurulum | Bağımlılıklar ve çalıştırma komutu | README aşağıda |
+| Test / simülasyon | Tekrarlanabilir test veya demo adımı | Projeye göre |
+| Performans | Donanım, veri seti ve ölçüm yöntemiyle birlikte metrik | Projeye göre |
+| Güvenilirlik | Hata senaryosu, log ve geri kazanım davranışı | Projeye göre |
+
+<a id="kurulum-ve-calistirma"></a>
+## Kurulum ve Çalıştırma
+
+Projenin gerçek kurulum, kullanım ve test komutları özgün README içeriğinde aşağıda korunmuştur. Donanım veya hareketli aktüatör içeren projelerde ilk denemeleri simülasyon, kuru çalışma veya güvenli test düzeneğinde yapın.
+
+<a id="guvenli-kullanim"></a>
+## Güvenli Kullanım
+
+> [!WARNING]
+> Uçuş, roket, sualtı, otonom araç, yüksek gerilim, tıbbi veya siber güvenlik bağlamındaki bileşenleri yalnızca yetkili ekip, uygun test ortamı ve ilgili mevzuata uygun prosedürlerle çalıştırın. Gerçek sistemde denemeden önce simülasyon/kuru çalışma ve geri dönüş planı kullanın.
+
+---
+
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
 > **Canonical repository:** `teknofest-yapay-zeka-film-sinema`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
@@ -10,23 +100,23 @@
 # 🎬 TEKNOFEST 2025: Yapay Zeka ile Sinema ve Medya Sanatları
 
 <div align="center">
-  
+
   [![Lint](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/lint.yml/badge.svg)](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/lint.yml)
   [![Tests](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/tests.yml/badge.svg)](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/tests.yml)
   [![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker)](Dockerfile)
   [![Status](https://img.shields.io/badge/DURUM-ELITE_PROD-success?style=for-the-badge&logo=mediamarkttürkiye)](https://github.com/bahattinyunus)
   [![Tech](https://img.shields.io/badge/MİMARİ-INDUSTRIAL_AI-blue?style=for-the-badge&logo=openai)](https://github.com/bahattinyunus)
   [![License](https://img.shields.io/badge/LİSANS-MIT-green?style=for-the-badge&logo=opensourceinitiative)](LICENSE)
-  
+
   ```text
-   ________  ________  ___  ___  ________  ________  _____ ______      
-  |\   __  \|\   __  \|\  \|\  \|\   __  \|\   __  \|\   _ \  _   \    
-  \ \  \|\  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \|\  \ \  \\\__\ \  \   
-   \ \   ____\ \   _  _\ \  \\\  \ \  \\\  \ \  \\\  \ \  \\|__| \  \  
-    \ \  \___|\ \  \\  \\ \  \\\  \ \  \\\  \ \  \\\  \ \  \    \ \  \ 
+   ________  ________  ___  ___  ________  ________  _____ ______
+  |\   __  \|\   __  \|\  \|\  \|\   __  \|\   __  \|\   _ \  _   \
+  \ \  \|\  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \|\  \ \  \\\__\ \  \
+   \ \   ____\ \   _  _\ \  \\\  \ \  \\\  \ \  \\\  \ \  \\|__| \  \
+    \ \  \___|\ \  \\  \\ \  \\\  \ \  \\\  \ \  \\\  \ \  \    \ \  \
      \ \__\    \ \__\\ _\\ \_______\ \_______\ \_______\ \__\    \ \__\
       \|__|     \|__|\|__|\|_______|\|_______|\|_______|\|__|     \|__|
-                                                                       
+
             ::: ARTIFICIAL INTELLIGENCE CINEMATIC UNIVERSE :::
   ```
 
@@ -64,7 +154,7 @@ Bu proje, sadece yerel bir başarı hedeflemekle kalmayıp, dünyadaki öncü ya
 
 TEKNOFEST 2025 "Eğitim Teknolojileri / Sanatta Yapay Zeka" vizyonu doğrultusunda titizlikle kurgulanan bu proje, **sinematografik üretim süreçlerini** uçtan uca otonomlaştıran, modüler ve yüksek performanslı bir dijital stüdyo altyapısıdır. Geleneksel sinemanın insan gücüne dayalı, yüksek maliyetli ve zaman alıcı süreçlerini algoritmik bir düzleme taşıyarak, yaratıcılığı statik bir sonuçtan dinamik bir sürece dönüştürmeyi amaçlamaktayız.
 
-Sistemimiz, piyasadaki mevcut üretken yapay zeka (Generative AI) araçlarını basit bir arayüzde bir araya getiren bir "araç seti" olmanın çok ötesindedir. Projenin asıl mühendislik katma değeri; büyük dil modelleri (LLM), görüntü difüzyon modelleri (Diffusion Models) ve karmaşık nöral ses sentezleyicilerini **entegre bir veri boru hattında (data pipeline)** tam bir uyum içinde çalıştıran, hata toleranslı ve ölçeklenebilir bir **"Orkestrasyon Motoru"** (Orchestration Engine) mimarisi sunmasıdır. 
+Sistemimiz, piyasadaki mevcut üretken yapay zeka (Generative AI) araçlarını basit bir arayüzde bir araya getiren bir "araç seti" olmanın çok ötesindedir. Projenin asıl mühendislik katma değeri; büyük dil modelleri (LLM), görüntü difüzyon modelleri (Diffusion Models) ve karmaşık nöral ses sentezleyicilerini **entegre bir veri boru hattında (data pipeline)** tam bir uyum içinde çalıştıran, hata toleranslı ve ölçeklenebilir bir **"Orkestrasyon Motoru"** (Orchestration Engine) mimarisi sunmasıdır.
 
 Vizyonumuz, sinema sanatını sadece büyük bütçeli stüdyoların ayrıcalığı olmaktan çıkarıp, bağımsız yönetmenlerin, eğitimcilerin ve dijital sanatçıların hayal güçlerini en yüksek teknik standartlarda gerçeğe dönüştürebilecekleri **demokratik bir üretim ekosistemi** inşa etmektir.
 
@@ -200,22 +290,22 @@ graph TD
 
     User[Yönetmen İstemi/Kurallar] --> NLP(Akıllı Senarist NLP Motoru)
     NLP:::llm --> |JSON| Script(Senaryo & Zaman Çizelgesi)
-    
+
     Script --> |Karakter & Atmosfer Verisi| SD(SDXL Jeneratör - Storyboard)
     Script --> |Diyalog Metinleri| TTS(ElevenLabs / VITS)
     Script --> |Duygu Vektörleri| Music(Suno Müzik Üretici)
-    
+
     SD:::vision --> KeyFrames(Anahtar Kareler / Referanslar)
     TTS:::audio --> Voice(.wav Ses Dosyaları)
     Music:::audio --> BGM(.mp3 Arkaplan Müziği)
-    
+
     KeyFrames --> VideoGen(Kinetik Video Motoru)
     VideoGen:::vision --> RawVideo(Ham Kesitler `.mp4`)
-    
+
     RawVideo --> Editor{Otonom Kurgu Motoru}
     Voice --> Editor
     BGM --> Editor
-    
+
     Editor --> Render(Tamamlanmış Kısa Film .mp4)
     Render:::core
 ```
